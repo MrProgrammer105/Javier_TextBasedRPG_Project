@@ -167,11 +167,12 @@ namespace Javier_TextBasedRPG_Project
                     }
                     if (choice == "x")
                     {
-
+                        player.Defend(enemy);
                     }
                     else if (choice == "y")
                     {
-
+                        player.Run();
+                        break;
                     }
 
                     //this will break the loop!

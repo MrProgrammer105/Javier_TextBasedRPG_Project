@@ -49,8 +49,8 @@ namespace Javier_TextBasedRPG_Project
             double rng = random.NextDouble();
             rng = rng / 2 + 0.75f;
             int randDamage = (int)(attackPower * rng);
-            unitToDefend.TakeDamage(randDamage);
-            Console.WriteLine(unitName + " Defends themself from " + unitToDefend.unitName + "random has taken" + randDamage+ " damage!");
+            //unitToDefend.TakeDamage(randDamage);
+            Console.WriteLine(unitName + " Defends themself from " + unitToDefend.unitName + " and has taken" + randDamage+ " damage!");
 
         }
         public void TakeDamage(int damage)
@@ -69,5 +69,12 @@ namespace Javier_TextBasedRPG_Project
             currentHp = heal + currentHp > MaxHp ? MaxHp : currentHp + heal;
             Console.WriteLine(UnitName + " heals"+ heal);
         }
+
+        public void Run()
+        {
+            Console.WriteLine("Player FLEES from battle");
+        }
+
+        
     }
 }
